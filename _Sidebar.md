@@ -1,0 +1,15 @@
+**agentstat**
+
+- [Home](https://github.com/dhanushk-offl/agentstat/wiki/Home)
+- [Installation](https://github.com/dhanushk-offl/agentstat/wiki/Installation)
+- [Quick Start](https://github.com/dhanushk-offl/agentstat/wiki/Quick-Start)
+- [Credentials and Accounts](https://github.com/dhanushk-offl/agentstat/wiki/Credentials-and-Accounts)
+- [OpenCode Go and Zen](https://github.com/dhanushk-offl/agentstat/wiki/OpenCode-Go-and-Zen)
+- [Reading Results](https://github.com/dhanushk-offl/agentstat/wiki/Reading-Results)
+- [API Reference](https://github.com/dhanushk-offl/agentstat/wiki/API-Reference)
+- [Provider Coverage](https://github.com/dhanushk-offl/agentstat/wiki/Provider-Coverage)
+- [Troubleshooting](https://github.com/dhanushk-offl/agentstat/wiki/Troubleshooting)
+- [Issues and Support](https://github.com/dhanushk-offl/agentstat/wiki/Issues-and-Support)
+- [Contributing and Development](https://github.com/dhanushk-offl/agentstat/wiki/Contributing-and-Development)
+- [Roadmap](https://github.com/dhanushk-offl/agentstat/wiki/Roadmap)
+- [Releases and Compatibility](https://github.com/dhanushk-offl/agentstat/wiki/Releases-and-Compatibility)
